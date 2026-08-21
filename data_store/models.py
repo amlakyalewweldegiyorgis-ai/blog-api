@@ -16,6 +16,9 @@ class Author(models.Model):
     join_date = models.DateField(auto_now_add=True)
     email = models.EmailField(unique=True)
 
+    def __str__(self):
+        return self.name
+
 
 class Blog(models.Model):
     LANGUAGE_CHOICES = [
@@ -29,3 +32,6 @@ class Blog(models.Model):
     author = models.ForeignKey(Author, on_delete=models.CASCADE)
     date_created = models.DateField(auto_now_add=True)
     read_by = models.PositiveIntegerField(default=0)
+
+    def __str__(self):
+        return self.title
