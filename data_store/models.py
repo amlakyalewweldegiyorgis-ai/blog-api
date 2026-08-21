@@ -17,7 +17,6 @@ class Author(models.Model):
     email = models.EmailField(unique=True)
 
 
-Blog
 class Blog(models.Model):
     LANGUAGE_CHOICES = [
         ('AM', 'Amharic'),
